@@ -57,7 +57,13 @@ body{padding:6px 8px 12px;font-family:GSans,'Helvetica Neue',Arial,sans-serif;co
  .caps{font-size:8px;letter-spacing:.12em}
  .chip{padding:4px 7px;gap:6px}.chip b{font-size:17px}.chip span{font-size:7px;letter-spacing:.06em}
  .col:nth-child(5)>div:nth-child(4){display:none}
- .aff{font-size:16px;line-height:1.15}.hand{display:none}.tag{font-size:7.5px}
+ .aff{font-size:16px;line-height:1.15}.hand{display:none}#yrow,.bar{display:none!important}.tag{font-size:7.5px}
+}
+@media (max-width:270px){
+ .col:nth-child(5)>.caps:nth-of-type(n+2){display:none}
+ .col:nth-child(5)>div:last-child{display:none}
+ .col:nth-child(5)>div:nth-last-child(2){display:none}
+ #greet{font-size:7.5px}.date{font-size:13px}.time{font-size:30px}.aff{font-size:15px}
 }
 </style></head><body>
 <div class="card">
@@ -76,7 +82,7 @@ body{padding:6px 8px 12px;font-family:GSans,'Helvetica Neue',Arial,sans-serif;co
   <div class="caps">Glow countdown</div>
   <div class="chip"><b id="ny">27</b><span id="nyl">days until<br>2027</span></div>
   <div class="chip"><b id="wk">1</b><span id="wkl">days until<br>the weekend</span></div>
-  <div style="margin-top:11px;display:flex;justify-content:space-between" class="caps"><span id="yl">2026</span><span id="yp">92%</span></div>
+  <div id="yrow" style="margin-top:11px;display:flex;justify-content:space-between" class="caps"><span id="yl">2026</span><span id="yp">92%</span></div>
   <div class="bar"><i id="yb" style="width:92%"></i></div>
  </div>
 </div>
